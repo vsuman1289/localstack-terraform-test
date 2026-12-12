@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tf: [1.14.0]
+        tf: ["1.13.5", "1.14.0"]
 
     # Dummy credentials accepted by LocalStack. These are not real AWS credentials.
     env:
